@@ -1,6 +1,6 @@
 # <a href="https://www.linkedin.com/in/joarder-rashid-8178b5292/">Joarder Rashid's</a> IT and Cybersecurity Project Portfolio 🔐
 
-I'm passionate about cybersecurity, with a particular interest in security engineering, cloud security, and security operations. My projects focus on solving real-world security challenges through hands-on experience with SIEM platforms, threat detection, vulnerability management, cloud infrastructure, and security automation. This portfolio documents my technical experience, implementation processes, and approach to solving security problems.
+I'm passionate about cybersecurity, with a focus on cloud security and security engineering. My projects focus on solving real-world security challenges through hands-on experience in threat detection, vulnerability management, cloud infrastructure, and security automation, using technologies such as Azure, Splunk, Microsoft Defender, Wireshark, Python, and Bash.
 
 ## 🚨 Threat Hunting & Security Operations
 
