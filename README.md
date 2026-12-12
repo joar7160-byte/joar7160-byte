@@ -36,6 +36,6 @@ I'm passionate about cybersecurity, with a focus on cloud security and security 
 
 ## 🤳 Connect With Me
 
-[<img align="left" alt="LinkedIn" width="24px" src="https://cdn.simpleicons.org/linkedin/0A66C2" />][linkedin]
+[<img align="left" alt="LinkedIn" width="24px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />][linkedin]
 
 [linkedin]: https://www.linkedin.com/in/joarder-rashid-8178b5292/
