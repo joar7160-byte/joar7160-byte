@@ -6,7 +6,7 @@ I'm passionate about cybersecurity, with a focus on cloud security and security 
 ## 🚨 Threat Hunting & Security Operations
 
 - **[Azure Mini SOC and Honeynet](https://github.com/joar7160-byte/Honeypot-VM-Attack-Map)**
-- **[CCDC Invitational 3 – Cyber Defense and Incident Response Report](https://github.com/joar7160-byte/CCDC-Invitational-3-report)**
+- **[CCDC Invitational 3 – Competition Report](https://github.com/joar7160-byte/CCDC-Invitational-3-report)**
 - **[Hydroficient IoT Cyber Defense (Grand Marina)](https://github.com/joar7160-byte/hydroficient-iot-cyber-defense)**
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joar7160-byte/threat-hunting-scenario-tor)**
 - **[Threat Hunting Report (Helpdesk)](https://github.com/joar7160-byte/threat-hunting-scenario-helpdesk)**
