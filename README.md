@@ -1,3 +1,4 @@
+
 # <a href="https://www.linkedin.com/in/joarder-rashid-8178b5292/">Joarder Rashid's</a> IT and Cybersecurity Project Portfolio 🔐
 
 I'm passionate about cybersecurity, with a focus on cloud security and security engineering. My projects focus on solving real-world security challenges through hands-on experience in threat detection, vulnerability management, cloud infrastructure, and security automation, using technologies such as Azure, Splunk, Microsoft Defender, Wireshark, Python, and Bash.
@@ -5,6 +6,7 @@ I'm passionate about cybersecurity, with a focus on cloud security and security 
 ## 🚨 Threat Hunting & Security Operations
 
 - **[Azure Mini SOC and Honeynet](https://github.com/joar7160-byte/Honeypot-VM-Attack-Map)**
+- **[CCDC Invitational 3 – Cyber Defense and Incident Response Report](https://github.com/joar7160-byte/CCDC-Invitational-3-report)**
 - **[Hydroficient IoT Cyber Defense (Grand Marina)](https://github.com/joar7160-byte/hydroficient-iot-cyber-defense)**
 - **[Threat Hunting Scenario (Tor Browser Usage)](https://github.com/joar7160-byte/threat-hunting-scenario-tor)**
 - **[Threat Hunting Report (Helpdesk)](https://github.com/joar7160-byte/threat-hunting-scenario-helpdesk)**
